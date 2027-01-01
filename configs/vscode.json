@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "readakshar": {
+      "type": "http",
+      "url": "https://readakshar.com/mcp"
+    }
+  }
+}

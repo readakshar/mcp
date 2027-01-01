@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "readakshar": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://readakshar.com/mcp"]
+    }
+  }
+}
