@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.readakshar/readakshar",
+  "title": "ReadAkshar",
+  "description": "Sanskrit, Awadhi, Braj & Hindi classics (129+ books): verse lookup, search, breakdowns & prosody.",
+  "websiteUrl": "https://readakshar.com",
+  "version": "1.0.1",
+  "repository": {
+    "url": "https://github.com/readakshar/mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://readakshar.com/mcp"
+    }
+  ]
+}
